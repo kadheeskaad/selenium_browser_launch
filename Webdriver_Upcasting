@@ -1,0 +1,18 @@
+package Empty_Browser_Launch;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+public class Webdriver_Upcasting 
+{
+	public static void main(String[] args) 
+	{
+//		Launching Chrome driver 
+		ChromeDriver driver = new ChromeDriver();
+		
+//		Launching Firefox driver
+		FirefoxDriver driver1 = new FirefoxDriver();
+		
+//		Launching Edge Driver
+		EdgeDriver driver2 = new EdgeDriver();
+	}
+}
