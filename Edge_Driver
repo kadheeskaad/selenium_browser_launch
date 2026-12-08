@@ -1,0 +1,10 @@
+package Empty_Browser_Launch;
+import org.openqa.selenium.edge.EdgeDriver;
+public class Edge_Driver 
+{
+	public static void main(String[] args) 
+	{
+//		Launching Edge Driver
+		EdgeDriver driver = new EdgeDriver();
+	}
+}
