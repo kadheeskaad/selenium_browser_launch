@@ -1,0 +1,10 @@
+package Empty_Browser_Launch;
+import org.openqa.selenium.firefox.FirefoxDriver;
+public class Firefox_Driver 
+{
+	public static void main(String[] args) 
+	{
+//		Launching Firefox driver
+		FirefoxDriver driver = new FirefoxDriver();
+	}
+}
